@@ -14,7 +14,7 @@ _text about Wednesday show from previous week_
 
 ##### image #####
 
-<text about Thursday segment (Ask A Brewer or Judge A Beer By Its Label)>
+_text about Thursday segment (Ask A Brewer or Judge A Beer By Its Label)_
 
 [button: link to Thursday blog post]
 
