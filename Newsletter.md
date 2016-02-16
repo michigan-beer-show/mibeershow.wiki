@@ -48,4 +48,4 @@ _This Week in Michigan beer_
 
 ***
 
-<footer>
+_footer_
