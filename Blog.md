@@ -1,4 +1,4 @@
-## Medium posts:
+## Medium posts
 
 **Regularly scheduled content:** We use [Medium (our blog)](http://blog.michiganbeershow.com) to post show recaps every Monday, Wednesday and Friday. We also post a throwback post each Saturday and Sunday. Throwback posts are shows that don't yet have a blog recap.
 
