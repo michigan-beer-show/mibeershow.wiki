@@ -18,7 +18,7 @@
 * _Tuesday News Day_ newsletter is released and promoted on Facebook & Twitter
 
 *Wednesday*
-* Wednesday show airs; SoundCloud link becomes public and pushes to Facebook & Twitter via Buffer
+* Wednesday show airs; SoundCloud link becomes public and pushes to Facebook & Twitter
 * Blog post recapping Wednesday show pushes to Facebook & Twitter via Buffer
 * Image + link promoting Wednesday content post pushes to Facebook, Twitter & Instagram
 
