@@ -11,7 +11,7 @@
 * [Blog post](https://blog.michiganbeershow.com/) recapping Monday show posts to Facebook & Twitter
 * Image + link promoting Monday content posts to Facebook, Twitter & Instagram
 * _This Week in Michigan Beer_ blog post & Facebook note go live
-* _This Week in Michigan Beer_ promo images & link to blog post (Medium) posts to Facebook & Twitter
+* _This Week in Michigan Beer_ promo images & link to blog post posts to Facebook & Twitter
 * _This Week in Michigan Beer_ promo image posts to Instagram
 
 *Tuesday*
