@@ -1,6 +1,6 @@
 ## Michigan Beer Show Wiki
 
-*Here you'll be able to find information about our internal processes:*
+**Here you'll be able to find information about our internal processes:**
 * [Social Media](https://github.com/michigan-beer-show/mibeershow/wiki/Social-Media)
 * [Content Schedule](https://github.com/michigan-beer-show/mibeershow/wiki/Content-Schedule)
 * [Blog](https://github.com/michigan-beer-show/mibeershow/wiki/Blog)
