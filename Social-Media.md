@@ -6,19 +6,27 @@
 
 ***
 
-###Day###	###Task###
-*M	Monday show airs; SoundCloud link becomes public; posted to Facebook & Twitter*
-M/T	[Blog post](https://blog.michiganbeershow.com/) recapping Monday show posts to Facebook & Twitter
-M/T	Image + link promoting Thursday content post: Facebook, Twitter & Instagram
-M	_This Week in Michigan Beer_ blog post & Facebook note go live
-M	_This Week in Michigan Beer_ promo images & link to blog post (Medium) posts to Facebook & Twitter
-M	_This Week in Michigan Beer_ promo image posts to Instagram
-T	_Tuesday News Day_ newsletter is released and promoted on Facebook & Twitter
-*W	Wednesday show airs; SoundCloud link becomes public and pushes to Facebook & Twitter via Buffer*
-W	Blog post recapping Wednesday show pushes to Facebook & Twitter via Buffer
-W	Image + link promoting Wednesday content post pushes to Facebook, Twitter & Instagram
-Th	Blog post & audio (if applicable) for _Judge A Beer By Its Label_ or _Ask a Brewer_
-Th	Image + link promoting Thursday content post pushes to Facebook, Twitter & Instagram
-*F	Friday show airs; SoundCloud link pushes to Facebook & Twitter via Buffer*
-F	Blog post recapping Friday show pushes to Facebook & Twitter via Buffer
-F	Image + link promoting Friday content post pushes to Facebook, Twitter & Instagram
+*Monday*
+* Monday show airs; SoundCloud link becomes public; posted to Facebook & Twitter*
+* [Blog post](https://blog.michiganbeershow.com/) recapping Monday show posts to Facebook & Twitter
+* Image + link promoting Monday content posts to Facebook, Twitter & Instagram
+* _This Week in Michigan Beer_ blog post & Facebook note go live
+* _This Week in Michigan Beer_ promo images & link to blog post (Medium) posts to Facebook & Twitter
+* _This Week in Michigan Beer_ promo image posts to Instagram
+
+*Tuesday*
+* _Tuesday News Day_ newsletter is released and promoted on Facebook & Twitter
+
+*Wednesday*
+* Wednesday show airs; SoundCloud link becomes public and pushes to Facebook & Twitter via Buffer
+* Blog post recapping Wednesday show pushes to Facebook & Twitter via Buffer
+* Image + link promoting Wednesday content post pushes to Facebook, Twitter & Instagram
+
+*Thursday*
+* Blog post & audio (if applicable) for _Judge A Beer By Its Label_ or _Ask a Brewer_
+* Image + link promoting Thursday content post pushes to Facebook, Twitter & Instagram
+
+*Friday*
+* Friday show airs; SoundCloud link pushes to Facebook & Twitter via Buffer
+* Blog post recapping Friday show pushes to Facebook & Twitter via Buffer
+* Image + link promoting Friday content post pushes to Facebook, Twitter & Instagram
