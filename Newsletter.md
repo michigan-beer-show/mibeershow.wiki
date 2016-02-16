@@ -4,11 +4,13 @@ Sample newsletter content:
 
 ##### image #####
 
-<text about Wednesday show from previous week>
+_text about Wednesday show from previous week_
 
 [button: link to Wednesday blog post]
 
+
 ***
+
 
 ##### image #####
 
@@ -16,25 +18,29 @@ Sample newsletter content:
 
 [button: link to Thursday blog post]
 
+***
+
 ##### image #####
 
-<text about Friday show from previous week>
+_text about Friday show from previous week_
 
 [button: link to Friday blog post]
 
+
 ***
 
 ##### image #####
 
-<text about Monday show from current week>
+_text about Monday show from current week_
 
 [button: link to Monday blog post]
 
+
 ***
 
 ##### image #####
 
-<This Week in Michigan beer>
+_This Week in Michigan beer_
 
 [list of inks to event information]
 
