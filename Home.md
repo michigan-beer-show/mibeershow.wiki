@@ -1,6 +1,6 @@
 # Michigan Beer Show wiki
 
-### Here you'll be able to find information about our internal processes such as:
+### Here you'll be able to find information about our internal processes:
 * Social Media Posting
 * Newsletter formatting and release
 * Episode release schedule
