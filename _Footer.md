@@ -1,0 +1,1 @@
+[Facebook](https://www.facebook.com/MichiganBeerShow/) · [Twitter](https://twitter.com/MIBeerShow) · [Instagram](http://instagram.com/mibeershow/) · [SoundCloud](https://soundcloud.com/mibeershow) · [iTunes](https://itunes.apple.com/us/podcast/the-michigan-beer-show/id985070913?mt=2) · 
