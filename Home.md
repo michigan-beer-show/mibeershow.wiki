@@ -2,7 +2,7 @@
 
 ### Here you'll be able to find information about our internal processes:
 * [Social Media Posting](https://github.com/michigan-beer-show/mibeershow/wiki/Social-Media-Posting)
-* Content Schedule
+* [Content Schedule](https://github.com/michigan-beer-show/mibeershow/wiki/Content-Schedule)
 * Newsletter formatting and release
 * Episode release schedule
 * Slack tips and tricks
