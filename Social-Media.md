@@ -7,7 +7,7 @@
 ***
 
 ### Monday
-* Monday show airs; SoundCloud link becomes public; posted to Facebook & Twitter*
+* Monday show airs; SoundCloud link becomes public; posted to Facebook & Twitter
 * [Blog post](https://blog.michiganbeershow.com/) recapping Monday show posts to Facebook & Twitter
 * Image + link promoting Monday content posts to Facebook, Twitter & Instagram
 * _This Week in Michigan Beer_ blog post & Facebook Note go live
